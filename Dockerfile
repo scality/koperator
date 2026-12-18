@@ -44,10 +44,10 @@ ARG GIT_SHA
 # Add metadata labels
 LABEL org.opencontainers.image.title="Kafka Operator"
 LABEL org.opencontainers.image.description="Kafka Operator for Kubernetes"
-LABEL org.opencontainers.image.vendor="Adobe"
+LABEL org.opencontainers.image.vendor="Scality"
 LABEL org.opencontainers.image.licenses="Apache-2.0"
-LABEL org.opencontainers.image.source="https://github.com/adobe/koperator"
-LABEL org.opencontainers.image.documentation="https://github.com/adobe/koperator/blob/main/README.md"
+LABEL org.opencontainers.image.source="https://github.com/scality/koperator"
+LABEL org.opencontainers.image.documentation="https://github.com/scality/koperator/blob/main/README.md"
 LABEL org.opencontainers.image.version="${VERSION}"
 LABEL org.opencontainers.image.created="${BUILT_AT}"
 LABEL org.opencontainers.image.revision="${GIT_SHA}"
